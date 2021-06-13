@@ -47,6 +47,8 @@ Pagination:
 >   pageSize : int
 > ```
 
+***
+
 ### Posts
 `api/posts`
 * `GET` `/count/{authorId}` `false` Returns count of posts by Author Id
@@ -69,6 +71,9 @@ Pagination:
 >   postId: long
 >   newText: string
 > ```
+
+***
+
 ### Topics
 `api/topics`
 * `GET` `/count/{authorId}` `false` Returns count of topics by Author Id
@@ -105,6 +110,9 @@ Pagination:
 >   rolesAllowedToRead: list
 >   rolesAllowedToWrite: list
 > ```
+
+***
+
 ### Admin (!Only admin methods)
 `api/admin`
 * `POST` `/register` `true` Method that allows admins to manualy create accounts in systems.
