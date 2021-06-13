@@ -105,3 +105,12 @@ Pagination:
 >   rolesAllowedToRead: list
 >   rolesAllowedToWrite: list
 > ```
+### Admin (!Only admin methods)
+`api/admin`
+* `POST` `/register` `true` Method that allows admins to manualy create accounts in systems.
+> ```text
+> Form body: 
+>   login: string
+>   password: string
+>   roles: list
+> ```
