@@ -5,6 +5,8 @@ Pagination:
   pageNumber - Number of page.
   pageSize - Size of page.
 ```
+
+_Ready-made collection of requests for Postman_ : [Download](https://drive.google.com/file/d/1BOX47fVupctNn7A8awtSAt9HQ5Aa1MKw/view?usp=sharing)
 ### Auth:
 `/api/auth`  
 * `POST` `/sign-in` `false` Request for login, returns token
