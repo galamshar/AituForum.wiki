@@ -1,6 +1,11 @@
 ## Routes
 **Struct**:  
 `method` `route` `need_token` 
+```text
+Pagination:
+  pageNumber - Number of page.
+  pageSize - Size of page.
+```
 ### Auth:
 `/api/auth`  
 * `POST` `/sign-in` `false` Request for login, returns token
@@ -41,3 +46,62 @@
 >   pageNumber : int
 >   pageSize : int
 > ```
+
+### Posts
+`api/posts`
+* `GET` `/count/{authorId}` `false` Returns count of posts by Author Id
+* `GET` `/{postId}` `true` Gets post by its id.
+* `GET` `/by-topic/{topicId}` `true` Gets posts by Topic id.
+> ```text
+> Params:  
+>   accountId : long
+>   pageNumber : int
+>   pageSize : int
+> ```
+* `POST` `/{topicId}/post` `true` Create new post by Topic id.
+> ```text
+> Form body: 
+>   text: string
+> ```
+* `POST` `/edit-post` `true` Edit post by Post id.
+> ```text
+> Form body: 
+>   postId: long
+>   newText: string
+> ```
+### Topics
+`api/topics`
+* `GET` `/count/{authorId}` `false` Returns count of topics by Author Id
+* `GET` `/root-topics` `false` Gets root topics.
+> ```text
+> Params:  
+>   pageNumber : int
+>   pageSize : int
+> ```
+* `GET` `/sub-topics` `false` Gets sub topics of topic.
+> ```text
+> Params:  
+>   topicId: long  # Parent topic id
+>   pageNumber : int
+>   pageSize : int
+> ```
+* `POST` `/create-topic` `true` Creates new root topic. (!Only admin role)
+> ```text
+> Form body: 
+>   name: string
+>   description: string
+>   canOwnPosts: boolean
+>   rolesAllowedToRead: list #Roles which allowed to read in topic
+>   rolesAllowedToWrite: list #Roles which allowed to write in topic
+> ```
+* `POST` `/create-suntopic` `true` Creates new subtopic.
+> ```text
+> Form body: 
+>   parentTopicId: long
+>   name: string
+>   description: string
+>   canOwnPosts: boolean
+>   rolesAllowedToRead: list
+>   rolesAllowedToWrite: list
+> ```
+* `GET` `/posts-count/{topicId}` `false` Returns count of posts in Topic
