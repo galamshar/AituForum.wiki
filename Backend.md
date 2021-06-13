@@ -1,4 +1,4 @@
-# Routes
+## Routes
 **Struct**:  
 `method` `route` `need_token` 
 ```text
@@ -6,7 +6,7 @@ Pagination:
   pageNumber - Number of page.
   pageSize - Size of page.
 ```
-## Auth:
+### Auth:
 `/api/auth`  
 * `POST` `/sign-in` `false` Request for login, returns token
 > ```text
