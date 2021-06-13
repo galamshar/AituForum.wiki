@@ -6,7 +6,7 @@ Pagination:
   pageSize - Size of page.
 ```
 
-_Ready-made collection of requests for Postman_ : [Download](https://drive.google.com/file/d/1BOX47fVupctNn7A8awtSAt9HQ5Aa1MKw/view?usp=sharing)
+_Ready-made collection of requests for Postman_ : _[Download](https://drive.google.com/file/d/1BOX47fVupctNn7A8awtSAt9HQ5Aa1MKw/view?usp=sharing)_
 ### Auth:
 `/api/auth`  
 * `POST` `/sign-in` `false` Request for login, returns token
