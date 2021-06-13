@@ -72,6 +72,7 @@ Pagination:
 ### Topics
 `api/topics`
 * `GET` `/count/{authorId}` `false` Returns count of topics by Author Id
+* `GET` `/posts-count/{topicId}` `false` Returns count of posts in Topic
 * `GET` `/root-topics` `false` Gets root topics.
 > ```text
 > Params:  
@@ -104,4 +105,3 @@ Pagination:
 >   rolesAllowedToRead: list
 >   rolesAllowedToWrite: list
 > ```
-* `GET` `/posts-count/{topicId}` `false` Returns count of posts in Topic
