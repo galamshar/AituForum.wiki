@@ -1,1 +1,1 @@
-**Configuration file of ASP.NET server - appsettings.json**
+**Configuration file of ASP.NET server** - `appsettings.json`
